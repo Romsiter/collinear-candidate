@@ -1,0 +1,63 @@
+{
+    "id": "3229458d-431b-4bd0-886d-77f234b3f799",
+    "started_at": "2026-06-28T20:04:53.143917",
+    "updated_at": "2026-06-28T20:10:45.432392",
+    "finished_at": "2026-06-28T20:10:45.432392",
+    "n_total_trials": 1,
+    "stats": {
+        "n_completed_trials": 1,
+        "n_errored_trials": 0,
+        "n_running_trials": 0,
+        "n_pending_trials": 0,
+        "n_cancelled_trials": 0,
+        "n_retries": 0,
+        "evals": {
+            "claude-code__claude-opus-4-7__adhoc": {
+                "n_trials": 1,
+                "n_errors": 0,
+                "metrics": [
+                    {
+                        "artifact_quality": 1.0,
+                        "constraint_satisfaction": 0.5,
+                        "functional_correctness": 1.0,
+                        "overall": 0.85,
+                        "robustness": 1.0
+                    }
+                ],
+                "pass_at_k": {},
+                "reward_stats": {
+                    "overall": {
+                        "0.85": [
+                            "sqlite-perf-triple-trap__fRtReeJ"
+                        ]
+                    },
+                    "functional_correctness": {
+                        "1.0": [
+                            "sqlite-perf-triple-trap__fRtReeJ"
+                        ]
+                    },
+                    "constraint_satisfaction": {
+                        "0.5": [
+                            "sqlite-perf-triple-trap__fRtReeJ"
+                        ]
+                    },
+                    "robustness": {
+                        "1.0": [
+                            "sqlite-perf-triple-trap__fRtReeJ"
+                        ]
+                    },
+                    "artifact_quality": {
+                        "1.0": [
+                            "sqlite-perf-triple-trap__fRtReeJ"
+                        ]
+                    }
+                },
+                "exception_stats": {}
+            }
+        },
+        "n_input_tokens": 1666808,
+        "n_cache_tokens": 1613058,
+        "n_output_tokens": 14702,
+        "cost_usd": 1.5099589999999998
+    }
+}

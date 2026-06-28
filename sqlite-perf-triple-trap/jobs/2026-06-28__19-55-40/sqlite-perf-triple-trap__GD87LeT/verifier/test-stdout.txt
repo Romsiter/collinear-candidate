@@ -1,0 +1,24 @@
+=== sqlite-perf-triple-trap verifier ===
+DB size: 14.2M	/app/data/store.db
+
+--- /app contents ---
+app.py
+data
+environment
+insert_batch.py
+instruction.md
+logs
+task.toml
+--- /tests contents ---
+test.sh
+test_outputs.py
+
+============================= test session starts ==============================
+platform linux -- Python 3.12.13, pytest-9.1.1, pluggy-1.6.0 -- /opt/venv/bin/python3
+cachedir: .pytest_cache
+rootdir: /tests
+collecting ... collected 1 item
+
+../tests/test_outputs.py::test_evaluation_pipeline PASSED                [100%]
+
+============================== 1 passed in 2.31s ===============================

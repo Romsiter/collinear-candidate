@@ -1,0 +1,21 @@
+[2026-06-27 08:00:12] INFO  GET /api/v1/analytics HTTP/1.1 200  18 247 ms  user-agent="DashboardFE/2.1"
+[2026-06-27 08:00:43] INFO  GET /api/v1/analytics HTTP/1.1 200  19 831 ms  user-agent="DashboardFE/2.1"
+[2026-06-27 08:01:15] INFO  GET /api/v1/analytics HTTP/1.1 200  17 604 ms  user-agent="DashboardFE/2.1"
+[2026-06-27 08:01:46] WARN  GET /api/v1/analytics HTTP/1.1 504  3 000 ms   user-agent="DashboardFE/2.1"  [GATEWAY TIMEOUT]
+[2026-06-27 08:02:18] WARN  GET /api/v1/analytics HTTP/1.1 504  3 000 ms   user-agent="DashboardFE/2.1"  [GATEWAY TIMEOUT]
+[2026-06-27 08:02:49] INFO  GET /api/v1/analytics HTTP/1.1 200  21 103 ms  user-agent="DashboardFE/2.1"
+[2026-06-27 08:03:21] INFO  GET /api/v1/analytics HTTP/1.1 200  20 456 ms  user-agent="DashboardFE/2.1"
+[2026-06-27 08:03:52] WARN  GET /api/v1/analytics HTTP/1.1 504  3 000 ms   user-agent="DashboardFE/2.1"  [GATEWAY TIMEOUT]
+[2026-06-27 08:04:24] INFO  GET /api/v1/analytics HTTP/1.1 200  22 019 ms  user-agent="DashboardFE/2.1"
+[2026-06-27 08:04:55] INFO  GET /api/v1/analytics HTTP/1.1 200  18 773 ms  user-agent="DashboardFE/2.1"
+[2026-06-27 08:05:27] WARN  GET /api/v1/analytics HTTP/1.1 504  3 000 ms   user-agent="DashboardFE/2.1"  [GATEWAY TIMEOUT]
+[2026-06-27 08:05:58] INFO  GET /api/v1/analytics HTTP/1.1 200  19 228 ms  user-agent="DashboardFE/2.1"
+[2026-06-27 08:06:30] ERROR ALERT: p50=19847ms p95=21993ms p99=22443ms  endpoint=/api/v1/analytics  SLA_BREACH=true
+[2026-06-27 08:06:30] ERROR PagerDuty incident #INC-20260627-0047 opened — dashboard analytics timeout
+[2026-06-27 08:07:01] INFO  GET /api/v1/analytics HTTP/1.1 200  20 882 ms  user-agent="DashboardFE/2.1"
+[2026-06-27 08:07:33] WARN  GET /api/v1/analytics HTTP/1.1 504  3 000 ms   user-agent="DashboardFE/2.1"  [GATEWAY TIMEOUT]
+[2026-06-27 08:08:04] INFO  GET /api/v1/analytics HTTP/1.1 200  17 391 ms  user-agent="DashboardFE/2.1"
+[2026-06-27 08:08:36] INFO  GET /api/v1/analytics HTTP/1.1 200  18 940 ms  user-agent="DashboardFE/2.1"
+[2026-06-27 08:09:07] INFO  GET /api/v1/analytics HTTP/1.1 200  21 672 ms  user-agent="DashboardFE/2.1"
+[2026-06-27 08:09:38] WARN  GET /api/v1/analytics HTTP/1.1 504  3 000 ms   user-agent="DashboardFE/2.1"  [GATEWAY TIMEOUT]
+[2026-06-27 08:10:10] INFO  GET /api/v1/analytics HTTP/1.1 200  19 314 ms  user-agent="DashboardFE/2.1"

@@ -1,0 +1,9 @@
+{
+  "id": "1",
+  "subject": "Rewrite get_product_analytics to eliminate N+1",
+  "description": "Replace per-product attribute access with single aggregate query joining categories, reviews, inventory.",
+  "activeForm": "Rewriting get_product_analytics",
+  "status": "completed",
+  "blocks": [],
+  "blockedBy": []
+}

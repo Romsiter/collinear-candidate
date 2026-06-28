@@ -1,0 +1,9 @@
+{
+  "id": "3",
+  "subject": "Verify all three SLAs (analytics, db size, insert_batch)",
+  "description": "Run analytics function, check db size, run insert_batch — all must satisfy constraints.",
+  "activeForm": "Verifying SLAs",
+  "status": "completed",
+  "blocks": [],
+  "blockedBy": []
+}

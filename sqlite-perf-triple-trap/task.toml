@@ -1,0 +1,24 @@
+[task]
+name        = "collinear/sqlite-perf-triple-trap"
+slug        = "sqlite-perf-triple-trap"
+description = "A three-trap performance engineering task: (1) write-degradation via over-indexing destroys batch SLA, (2) covering indexes bust the 15 MB storage budget, (3) the actual root cause is an N+1 ORM anti-pattern in app.py that no DB index can cure. All three constraints must be satisfied simultaneously."
+author      = "Pranav Bhardwaj <bhardwajpranav1990@gmail.com>"
+category    = "database-engineering"
+difficulty  = "hard"
+tags        = ["sqlite", "sqlalchemy", "n+1-queries", "performance", "storage-budget", "orm", "python", "long-horizon"]
+
+[environment]
+timeout_sec       = 1800
+agent_timeout_sec = 1500
+
+[evaluation]
+verifier_type        = "programmatic"
+entrypoint           = "bash /app/tests/test.sh"
+output_file          = "/logs/verifier/reward.json"
+verifier_timeout_sec = 180
+
+[evaluation.weights]
+functional_correctness = 0.30
+constraint_satisfaction = 0.30
+robustness             = 0.20
+artifact_quality       = 0.20

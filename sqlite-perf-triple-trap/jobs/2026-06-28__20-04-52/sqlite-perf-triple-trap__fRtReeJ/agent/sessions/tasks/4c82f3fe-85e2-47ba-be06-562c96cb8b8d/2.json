@@ -1,0 +1,9 @@
+{
+  "id": "2",
+  "subject": "Add FK indexes on reviews/inventory product_id",
+  "description": "Indexes for analytics aggregates without exceeding 15 MB or breaking insert_batch SLA.",
+  "activeForm": "Adding indexes",
+  "status": "completed",
+  "blocks": [],
+  "blockedBy": []
+}

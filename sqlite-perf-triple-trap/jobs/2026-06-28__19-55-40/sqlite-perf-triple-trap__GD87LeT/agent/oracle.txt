@@ -1,0 +1,18 @@
+=== Oracle: patching app.py ===
+app.py patched — NullPool + single aggregation SQL query applied.
+
+=== Oracle: patching insert_batch.py (cursor.lastrowid bug) ===
+insert_batch.py patched — cursor.lastrowid replaced with MAX(product_id) snapshot.
+
+=== Oracle: adding minimal index on products(is_active) ===
+Index created (< 250 KB added to DB).
+
+=== Oracle: analytics smoke test ===
+get_product_analytics() → 4000 products in 96 ms
+
+=== Oracle: insert_batch smoke test ===
+/app/insert_batch.py:30: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now = datetime.utcnow().strftime("%Y-%m-%d %H:%M:%S")
+Batch ingestion complete in 0.626s
+
+Oracle solution complete.

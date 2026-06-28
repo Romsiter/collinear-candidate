@@ -1,0 +1,54 @@
+=== sqlite-perf-triple-trap verifier ===
+DB size: 14.1M	/app/data/store.db
+
+--- /app contents ---
+app.py
+data
+environment
+insert_batch.py
+instruction.md
+logs
+task.toml
+--- /tests contents ---
+test.sh
+test_outputs.py
+
+============================= test session starts ==============================
+platform linux -- Python 3.12.13, pytest-9.1.1, pluggy-1.6.0 -- /opt/venv/bin/python3
+cachedir: .pytest_cache
+rootdir: /tests
+collecting ... collected 1 item
+
+../tests/test_outputs.py::test_evaluation_pipeline FAILED                [100%]
+
+=================================== FAILURES ===================================
+___________________________ test_evaluation_pipeline ___________________________
+/tests/test_outputs.py:245: in test_evaluation_pipeline
+    assert write_ok, (
+E   AssertionError: insert_batch.py exceeded 5.0s SLA. Heavy index maintenance is likely degrading write performance.
+E   assert False
+----------------------------- Captured stdout call -----------------------------
+[FC] get_product_analytics() → 4000 rows in 151 ms
+[CS] DB size: 14.12 MB (limit 15.0 MB)
+[CS] insert_batch.py → exit=1 in 0.388s (limit 5.0s)
+[CS]   stderr: /app/insert_batch.py:30: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now = datetime.utcnow().strftime("%Y-%m-%d %H:%M:%S")
+Traceback (most recent call last):
+  File "/app/insert_batch.py", line 92, in <module>
+    run_batch_ingestion()
+  File "/app/insert_batch.py", line 53, in run_batch_ingestion
+    new_ids = list(range(last_id - PRODUCT_BATCH + 1, last_id + 1))
+                         ~~~~~~~~^~~~~~~~~~~~~~~
+TypeError: unsupported operand type(s) for -: 'NoneType' and 'int'
+[ROB] analytics rows=4000 reviews=35225 event_log=present active_products=4000
+[AQ] All 200 sampled rows passed field-validity checks
+{
+  "overall": 0.85,
+  "functional_correctness": 1.0,
+  "constraint_satisfaction": 0.5,
+  "robustness": 1.0,
+  "artifact_quality": 1.0
+}
+=========================== short test summary info ============================
+FAILED ../tests/test_outputs.py::test_evaluation_pipeline - AssertionError: i...
+============================== 1 failed in 1.56s ===============================
